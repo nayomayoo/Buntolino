@@ -18,7 +18,7 @@
 <!-- One or two sentences: what is it, who is it for, why is it fun/useful?
      Then a hero image or GIF of the finished project. -->
 
-[Project Name] is a [party game / interactive installation / tool / …] for [number] players that [what it does in one sentence]. It was built as part of the *Physical Computing* module at OST.
+Buntolino is an interactive game for one player that makes you learn colours within 5 levels. It was built as part of the *Physical Computing* module at OST.
 
 ![Finished project](docs/assets/images/hero.jpg)
 
@@ -27,8 +27,8 @@
      README editor on github.com, or link YouTube/Vimeo.
      ⚠️ Do NOT link a school OneDrive/SharePoint folder – outsiders can't open it. -->
 
-**Team:** [Name 1](https://github.com/username1), [Name 2](https://github.com/username2)  
-**Course:** Physical Computing, OST – [Semester, Year]
+**Team:** Leandro (https://github.com/username1), Lorena (https://github.com/username2), Naya
+**Course:** Physical Computing, OST – First Semester, 2026
 
 <!-- Optional: offer a second language, e.g. [Deutsche Version](README_DE.md) -->
 
