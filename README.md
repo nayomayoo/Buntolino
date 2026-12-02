@@ -13,7 +13,7 @@
 =====================================================================
 -->
 
-# [Buntolino]
+# [Project Name]
 
 <!-- One or two sentences: what is it, who is it for, why is it fun/useful?
      Then a hero image or GIF of the finished project. -->
